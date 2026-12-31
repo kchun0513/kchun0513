@@ -113,7 +113,7 @@ Flutter를 중심으로 모바일 앱을 개발하고 Google Play와 App Store �
 2024 제4회 한양대 ERICA 해동창업경진대회 학생부 우수상 (팀 슬기로운낭만지기)
 
 <b>자격</b>  
-정보처리기사, SQLD
+정보처리기사, SQLD, 리눅스마스터 2급
 
 ## Algorithm Study
 
