@@ -90,7 +90,7 @@ Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다
       <sub>호텔 업무 처리 앱</sub>
     </td>
     <td>
-      <b>담당</b>: Flutter 직원용 앱 개발<br />
+      <b>담당</b>: Flutter 호텔 직원용 업무 처리 앱 개발<br />
       <b>기능</b>: 업무 배정, 부서별 업무 조회
     </td>
   </tr>
@@ -103,7 +103,7 @@ Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다
       <sub>무인 체크인 및 현장 관제</sub>
     </td>
     <td>
-      <b>담당</b>: Flutter 체크인 및 관제 앱 개발<br />
+      <b>담당</b>: Flutter 체크인 및 관제 앱 개발, 아두이노 초기 펌웨어 개발<br />
       <b>기능</b>: 영상통화, 문의 챗봇, Bluetooth 비품 보관함
     </td>
   </tr>
