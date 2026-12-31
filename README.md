@@ -31,50 +31,43 @@ Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다
   <tr>
     <th>연도</th>
     <th>프로젝트</th>
-    <th>핵심 기능</th>
-    <th>링크</th>
+    <th>담당 및 핵심 기능</th>
   </tr>
   <tr>
     <td>2026</td>
     <td>
-      <b>FirstFolio</b><br />
+      <a href="https://github.com/KB7-25-2/FirstFolio-FE">
+        <b>FirstFolio</b>
+      </a><br />
       <sub>금융 교육 플랫폼</sub>
     </td>
     <td>
-      금융 학습과 퀴즈 진도 관리<br />
-      ApexCharts와 Polling 기반 실시간 시세 반영
-    </td>
-    <td>
-      <a href="https://github.com/KB7-25-2/FirstFolio-FE">GitHub</a>
+      <b>담당</b>: Vue.js 프론트엔드 및 테스트 구축<br />
+      <b>기능</b>: 학습 진도 관리, ApexCharts 시세 반영
     </td>
   </tr>
   <tr>
     <td>2026</td>
     <td>
-      <b>Bu-Ting</b><br />
+      <a href="https://github.com/B-TING/bu-ting-mobile">
+        <b>Bu-Ting</b>
+      </a><br />
       <sub>부산 AI 여행 가이드 앱</sub>
     </td>
     <td>
-      여행 취향 기반 AI 일정 생성<br />
-      카카오맵 연동과 여행 편의 정보 제공
-    </td>
-    <td>
-      <a href="https://github.com/B-TING/bu-ting-mobile">GitHub</a>
+      <b>담당</b>: React Native 앱 개발<br />
+      <b>기능</b>: AI 일정 생성, 카카오맵 연동
     </td>
   </tr>
   <tr>
     <td>2025</td>
     <td>
       <b>오늘운동</b><br />
-      <sub>공공데이터 활용 AI 운동 일지</sub>
+      <sub><a href="https://github.com/Team2Kim/flutter_frontend">앱</a> / <a href="https://github.com/Team2Kim/exerciesRecord-AI">AI 서버</a></sub>
     </td>
     <td>
-      운동 기록 CRUD와 신체 부위별 운동 검색<br />
-      OpenAI API와 FAISS 기반 운동 평가 및 루틴 추천
-    </td>
-    <td>
-      <a href="https://github.com/Team2Kim/flutter_frontend">앱</a><br />
-      <a href="https://github.com/Team2Kim/exerciesRecord-AI">AI 서버</a>
+      <b>담당</b>: Flutter 앱, FastAPI AI 서버 개발<br />
+      <b>기능</b>: 운동 기록 관리, AI 운동 평가 및 루틴 추천
     </td>
   </tr>
   <tr>
@@ -84,39 +77,34 @@ Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다
       <sub>챗봇 상담 플랫폼</sub>
     </td>
     <td>
-      네이버 톡톡과 자체 웹사이트 챗봇 연동<br />
-      Socket.io 기반 실시간 상담 채팅
-    </td>
-    <td>
-      비공개
+      <b>담당</b>: 웹 프론트엔드, 챗봇 채팅 개발<br />
+      <b>기능</b>: 네이버 톡톡 연동, Socket.io 실시간 상담
     </td>
   </tr>
   <tr>
     <td>2024</td>
     <td>
-      <b>로즈골드 매니지먼트</b><br />
-      <sub>호텔 업무 처리 애플리케이션</sub>
+      <a href="https://app.notion.com/p/44729f32d32f8157b7b7e6fb7ea3e0d5">
+        <b>로즈골드 매니지먼트</b>
+      </a><br />
+      <sub>호텔 업무 처리 앱</sub>
     </td>
     <td>
-      객실 요청 업무 등록과 직원 배정<br />
-      부서별 업무 조회와 업무 이전
-    </td>
-    <td>
-      <a href="https://app.notion.com/p/44729f32d32f8157b7b7e6fb7ea3e0d5">Notion</a>
+      <b>담당</b>: Flutter 직원용 앱 개발<br />
+      <b>기능</b>: 업무 배정, 부서별 업무 조회
     </td>
   </tr>
   <tr>
     <td>2024</td>
     <td>
-      <b>MoonLight</b><br />
-      <sub>무인 체크인 및 현장 관제 솔루션</sub>
+      <a href="https://app.notion.com/p/44729f32d32f81529cf5d0d3e89a60a2">
+        <b>MoonLight</b>
+      </a><br />
+      <sub>무인 체크인 및 현장 관제</sub>
     </td>
     <td>
-      Agora 기반 관제실 영상통화와 무인 체크인<br />
-      기타 문의 챗봇과 Bluetooth 추가 비품 보관함 제어
-    </td>
-    <td>
-      <a href="https://app.notion.com/p/44729f32d32f81529cf5d0d3e89a60a2">Notion</a>
+      <b>담당</b>: Flutter 체크인 및 관제 앱 개발<br />
+      <b>기능</b>: 영상통화, 문의 챗봇, Bluetooth 비품 보관함
     </td>
   </tr>
 </table>
