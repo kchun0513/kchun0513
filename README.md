@@ -1,6 +1,6 @@
 <div align="center">
 
-# 김충훈 | Mobile & Web Developer
+# 김충훈 | Mobile Developer
 
 Flutter 중심의 애플리케이션을 개발해왔습니다.</br>
 Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다.</br>
