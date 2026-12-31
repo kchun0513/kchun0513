@@ -150,12 +150,6 @@ Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다
 <a href="https://solved.ac/kchun0513">
   <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=kchun0513" />
 </a>
-<a href="https://solved.ac/kchun0513">
-  <img
-    src="https://solvedac-readme-stats.vercel.app/api?handle=kchun0513&v=2&streak=true"
-    alt="solved.ac stats"
-  />
-</a>
 
 </div>
 
