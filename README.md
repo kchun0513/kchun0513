@@ -2,28 +2,17 @@
 
 # 김충훈 | Mobile Developer
 
-Flutter 중심의 애플리케이션을 개발해왔습니다.</br>
-Google PlayStore, Apple App Store에 앱 배포 및 운영을 경험했습니다.</br>
-실시간 통신, 외부 API 연동, 인증과 상태 관리와 같은 서비스가 실제로 동작하는 과정의 문제를 직접 해결했습니다.
-<br />
+Flutter를 중심으로 모바일 앱을 개발하고 Google Play와 App Store 배포 및 운영을 경험했습니다.  
+실시간 통신, 외부 API 연동, 인증과 상태 관리 과정에서 발생한 문제를 직접 해결해 왔습니다.
 
 ## Tech Stack
 
-### Mobile
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### Web Frontend
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)
-
-### Backend and AI
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge&logo=databricks&logoColor=white)
-
-### Testing and Realtime
-
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![Agora](https://img.shields.io/badge/Agora-099DFD?style=for-the-badge&logo=agora&logoColor=white)
+| 분야 | 기술 |
+| --- | --- |
+| Mobile | Flutter, Dart, React Native, Kotlin |
+| Web Frontend | Vue.js, Vite, Pinia |
+| Backend and AI | Python, FastAPI, Django, MySQL, OpenAI, FAISS |
+| Testing and Realtime | Vitest, Playwright, Socket.io, Agora |
 
 ## Featured Projects
 
